@@ -2,7 +2,9 @@ const fs = require('fs');
 const path = require('path');
 
 const root = path.resolve(__dirname, '..');
-const master = path.resolve(root, '../cat-prepositions-3d.html');
+const localMaster = path.resolve(root, 'cat-prepositions-3d.html');
+const parentMaster = path.resolve(root, '../cat-prepositions-3d.html');
+const master = fs.existsSync(localMaster) ? localMaster : parentMaster;
 const out = path.resolve(root, 'www/index.html');
 
 let html = fs.readFileSync(master, 'utf8');
