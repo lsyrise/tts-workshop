@@ -1,0 +1,9 @@
+{
+  "appId": "com.lsy.mishmish",
+  "appName": "Mishmish 找位置",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FFF6F2"
+  }
+}
